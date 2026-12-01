@@ -4,6 +4,8 @@ The remote [Model Context Protocol](https://modelcontextprotocol.io) server of [
 
 [![CI](https://github.com/PatrolTech/mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/PatrolTech/mcp-server/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![PatrolTech/mcp-server MCP server](https://glama.ai/mcp/servers/PatrolTech/mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/PatrolTech/mcp-server)
+[![PatrolTech MCP connector](https://glama.ai/mcp/connectors/online.patroltech/patroltech/badges/score.svg)](https://glama.ai/mcp/connectors/online.patroltech/patroltech)
 
 This repository holds only the server code. **To install the connector** in your assistant, use [PatrolTech/ai-integrations](https://github.com/PatrolTech/ai-integrations): plugins, MCP Registry entry and instructions for each client.
 
