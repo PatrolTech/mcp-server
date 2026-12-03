@@ -57,7 +57,7 @@
     "@eslint/js": "10.0.1",
     "@modelcontextprotocol/client": "2.4.0",
     "@types/express": "5.0.6",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@types/supertest": "7.2.1",
     "esbuild": "0.28.2",
     "eslint": "10.15.0",
@@ -68,7 +68,7 @@
     "tsx": "4.23.15",
     "typescript": "5.9.3",
     "typescript-eslint": "8.74.0",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "overrides": {
     "minimatch": "11.0.3"
