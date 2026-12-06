@@ -1,6 +1,6 @@
 {
   "name": "@patroltech/mcp-server",
-  "version": "0.2.13",
+  "version": "0.2.14",
   "private": true,
   "description": "PatrolTech remote MCP server: lets AI assistants read and act on a PatrolTech account over OAuth",
   "license": "MIT",
@@ -45,7 +45,7 @@
   "dependencies": {
     "@modelcontextprotocol/node": "2.1.2",
     "@modelcontextprotocol/server": "2.4.0",
-    "@patroltech/agent-capabilities": "^0.2.9",
+    "@patroltech/agent-capabilities": "^0.4.0",
     "@patroltech/sdk-api": "^2.0.4",
     "express": "5.3.0",
     "express-rate-limit": "8.7.5",
